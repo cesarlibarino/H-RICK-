@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Lô-ruana Alves | Nutricionista</title>
+  <title>Cardápio Queima Total | Herick Ebony</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,17 +12,18 @@
 
   <style>
     :root{
-      --purple:#6b5278;
-      --purple-dark:#33223d;
-      --purple-soft:#f5edf8;
-      --pink:#e9799f;
-      --pink-soft:#fff0f6;
+      --dark:#101214;
+      --dark2:#1d2327;
+      --black:#070809;
+      --orange:#ff6b2c;
+      --orange-soft:#fff0e8;
+      --gold:#d89b45;
       --cream:#fffaf4;
       --white:#ffffff;
       --text:#252322;
       --muted:#6d6864;
-      --line:rgba(51,34,61,.13);
-      --shadow:0 28px 70px rgba(51,34,61,.15);
+      --line:rgba(255,107,44,.16);
+      --shadow:0 28px 70px rgba(7,8,9,.22);
       --serif:'Fraunces', serif;
       --sans:'Inter', sans-serif;
       --transition:all .35s cubic-bezier(.25,1,.5,1);
@@ -60,9 +61,9 @@
       align-items:center;
       justify-content:center;
       gap:10px;
-      background:var(--purple-dark);
+      background:var(--orange);
       color:var(--white);
-      border:1px solid var(--purple-dark);
+      border:1px solid var(--orange);
       padding:18px 30px;
       border-radius:999px;
       text-transform:uppercase;
@@ -70,26 +71,26 @@
       font-size:13px;
       font-weight:900;
       transition:var(--transition);
-      box-shadow:0 18px 42px rgba(51,34,61,.24);
+      box-shadow:0 18px 42px rgba(255,107,44,.28);
     }
 
     .btn:hover{
       transform:translateY(-4px);
-      background:var(--purple);
-      border-color:var(--purple);
-      box-shadow:0 24px 52px rgba(51,34,61,.30);
+      background:#ff7d45;
+      border-color:#ff7d45;
+      box-shadow:0 24px 52px rgba(255,107,44,.36);
     }
 
     .btn-secondary{
-      background:var(--white);
-      color:var(--purple-dark);
-      border-color:rgba(51,34,61,.14);
+      background:rgba(255,255,255,.08);
+      color:white;
+      border-color:rgba(255,255,255,.18);
       box-shadow:none;
     }
 
     .btn-secondary:hover{
-      background:var(--purple-soft);
-      color:var(--purple-dark);
+      background:white;
+      color:var(--dark);
       box-shadow:none;
     }
 
@@ -97,9 +98,9 @@
       display:inline-flex;
       align-items:center;
       gap:10px;
-      color:var(--purple-dark);
-      background:var(--purple-soft);
-      border:1px solid rgba(51,34,61,.15);
+      color:var(--orange);
+      background:rgba(255,107,44,.10);
+      border:1px solid rgba(255,107,44,.20);
       padding:11px 16px;
       border-radius:999px;
       text-transform:uppercase;
@@ -112,20 +113,20 @@
       content:"";
       width:7px;
       height:7px;
-      background:var(--pink);
+      background:var(--orange);
       border-radius:999px;
     }
 
     .title{
       font-family:var(--serif);
-      color:var(--purple-dark);
+      color:var(--dark);
       font-size:56px;
       line-height:1.02;
       letter-spacing:-1.4px;
       font-weight:800;
     }
 
-    .title span{color:var(--pink)}
+    .title span{color:var(--orange)}
 
     .subtitle{
       color:var(--muted);
@@ -135,10 +136,10 @@
     }
 
     .card{
-      background:rgba(255,255,255,.82);
-      border:1px solid var(--line);
+      background:rgba(255,255,255,.86);
+      border:1px solid rgba(7,8,9,.08);
       border-radius:28px;
-      box-shadow:0 20px 55px rgba(51,34,61,.08);
+      box-shadow:0 20px 55px rgba(7,8,9,.08);
       backdrop-filter:blur(12px);
       transition:var(--transition);
     }
@@ -146,7 +147,7 @@
     .card:hover{
       transform:translateY(-7px);
       box-shadow:var(--shadow);
-      border-color:rgba(233,121,159,.38);
+      border-color:rgba(255,107,44,.35);
     }
 
     .blob{
@@ -154,12 +155,12 @@
       width:430px;
       height:430px;
       border-radius:999px;
-      background:rgba(107,82,120,.18);
+      background:rgba(255,107,44,.20);
       filter:blur(95px);
       pointer-events:none;
     }
 
-    .blob.pink{background:rgba(233,121,159,.20)}
+    .blob.dark{background:rgba(255,255,255,.10)}
 
     .center{
       text-align:center;
@@ -188,26 +189,26 @@
 
     .brand{
       font-weight:900;
-      color:var(--purple-dark);
+      color:white;
       letter-spacing:-.5px;
       font-size:18px;
     }
 
-    .brand span{color:var(--pink)}
+    .brand span{color:var(--orange)}
 
     .nav-links{
       display:flex;
       align-items:center;
       gap:26px;
       font-size:13px;
-      color:rgba(51,34,61,.70);
+      color:rgba(255,255,255,.72);
       font-weight:800;
     }
 
-    .nav-links a:hover{color:var(--pink)}
+    .nav-links a:hover{color:white}
 
     .nav-cta{
-      background:var(--purple-dark);
+      background:var(--orange);
       color:white;
       padding:12px 18px;
       border-radius:999px;
@@ -223,9 +224,10 @@
       align-items:center;
       padding:122px 0 72px;
       background:
-        radial-gradient(circle at 82% 18%, rgba(233,121,159,.22), transparent 30%),
-        radial-gradient(circle at 16% 78%, rgba(107,82,120,.18), transparent 34%),
-        linear-gradient(180deg,#fff7fb 0%, var(--cream) 100%);
+        radial-gradient(circle at 82% 18%, rgba(255,107,44,.25), transparent 30%),
+        radial-gradient(circle at 16% 78%, rgba(216,155,69,.16), transparent 34%),
+        linear-gradient(135deg,#070809 0%, #1d2327 100%);
+      color:white;
     }
 
     .hero-grid{
@@ -240,16 +242,16 @@
       font-size:68px;
       line-height:.98;
       letter-spacing:-2px;
-      color:var(--purple-dark);
+      color:white;
       font-weight:800;
       margin-top:22px;
       max-width:760px;
     }
 
-    .hero h1 span{color:var(--pink)}
+    .hero h1 span{color:var(--orange)}
 
     .hero p{
-      color:var(--muted);
+      color:rgba(255,255,255,.76);
       font-size:18px;
       line-height:1.7;
       margin-top:24px;
@@ -273,49 +275,54 @@
 
     .proof{
       padding:18px;
-      background:rgba(255,255,255,.76);
-      border:1px solid var(--line);
+      background:rgba(255,255,255,.08);
+      border:1px solid rgba(255,255,255,.12);
       border-radius:22px;
+      backdrop-filter:blur(10px);
     }
 
     .proof strong{
-      color:var(--purple-dark);
+      color:white;
       display:block;
       font-weight:900;
       margin-bottom:6px;
     }
 
     .proof span{
-      color:var(--muted);
+      color:rgba(255,255,255,.66);
       font-size:12.5px;
       line-height:1.4;
       display:block;
     }
 
-    .portrait-wrap{
+    .product-wrap{
       position:relative;
       display:flex;
       justify-content:center;
       align-items:center;
     }
 
-    .portrait-card{
+    .product-card{
       position:relative;
       width:100%;
-      max-width:420px;
-      background:white;
-      border:10px solid white;
-      border-radius:220px 220px 32px 32px;
-      box-shadow:var(--shadow);
+      max-width:440px;
+      background:rgba(255,255,255,.10);
+      border:1px solid rgba(255,255,255,.16);
+      border-radius:34px;
+      box-shadow:0 34px 85px rgba(0,0,0,.32);
       overflow:hidden;
+      padding:18px;
       z-index:3;
+      backdrop-filter:blur(10px);
     }
 
-    .portrait-card img{
+    .product-card img{
       width:100%;
+      border-radius:24px;
       aspect-ratio:4/5;
       object-fit:cover;
-      object-position:center top;
+      object-position:center;
+      background:#111;
     }
 
     .floating-card{
@@ -323,12 +330,12 @@
       right:-20px;
       bottom:34px;
       z-index:5;
-      background:var(--purple-dark);
-      color:white;
+      background:white;
+      color:var(--dark);
       max-width:285px;
       border-radius:28px;
       padding:22px;
-      box-shadow:0 22px 60px rgba(51,34,61,.24);
+      box-shadow:0 22px 60px rgba(0,0,0,.22);
     }
 
     .floating-card strong{
@@ -337,12 +344,12 @@
       font-size:25px;
       line-height:1.05;
       margin-bottom:8px;
-      color:#ffe6f0;
+      color:var(--dark);
     }
 
     .floating-card span{
       display:block;
-      color:rgba(255,255,255,.76);
+      color:var(--muted);
       font-size:13px;
       line-height:1.5;
     }
@@ -358,7 +365,7 @@
     .icon{
       width:52px;
       height:52px;
-      background:var(--pink-soft);
+      background:var(--orange-soft);
       border-radius:18px;
       display:flex;
       align-items:center;
@@ -369,7 +376,7 @@
 
     .pain-card h3{
       font-family:var(--serif);
-      color:var(--purple-dark);
+      color:var(--dark);
       font-size:26px;
       line-height:1.12;
       margin-bottom:14px;
@@ -382,7 +389,7 @@
     }
 
     .section-soft{
-      background:linear-gradient(180deg,var(--purple-soft),#fffaf4);
+      background:linear-gradient(180deg,#fff1e8,#fffaf4);
     }
 
     .split{
@@ -398,14 +405,14 @@
       border-radius:34px;
       padding:18px;
       box-shadow:var(--shadow);
-      border:1px solid var(--line);
+      border:1px solid rgba(7,8,9,.08);
     }
 
     .image-box::after{
       content:"";
       position:absolute;
       inset:28px -24px -24px 28px;
-      border:1px solid rgba(233,121,159,.55);
+      border:1px solid rgba(255,107,44,.55);
       border-radius:34px;
       z-index:-1;
     }
@@ -437,7 +444,7 @@
     }
 
     .bullet b{
-      color:var(--pink);
+      color:var(--orange);
       flex-shrink:0;
     }
 
@@ -452,7 +459,7 @@
 
     .step strong{
       font-family:var(--serif);
-      color:var(--pink);
+      color:var(--orange);
       font-size:38px;
       line-height:1;
       display:block;
@@ -460,7 +467,7 @@
     }
 
     .step h3{
-      color:var(--purple-dark);
+      color:var(--dark);
       font-size:20px;
       margin-bottom:10px;
     }
@@ -471,71 +478,120 @@
       line-height:1.55;
     }
 
-    .objection{
-      background:var(--purple-dark);
+    .dark-section{
+      background:var(--black);
       color:white;
     }
 
-    .objection .title{color:white}
-    .objection .title span{color:#ffe6f0}
-    .objection .subtitle{color:rgba(255,255,255,.74)}
+    .dark-section .title{color:white}
+    .dark-section .title span{color:var(--orange)}
+    .dark-section .subtitle{color:rgba(255,255,255,.72)}
 
-    .objection .tag{
-      background:rgba(255,255,255,.10);
+    .dark-section .tag{
+      background:rgba(255,255,255,.08);
       color:white;
-      border-color:rgba(255,255,255,.16);
+      border-color:rgba(255,255,255,.14);
     }
 
-    .objection-grid{
+    .dark-grid{
       display:grid;
       grid-template-columns:repeat(2,1fr);
       gap:18px;
       margin-top:34px;
     }
 
-    .objection-card{
+    .dark-card{
       background:rgba(255,255,255,.06);
       border:1px solid rgba(255,255,255,.10);
       border-radius:26px;
       padding:26px;
     }
 
-    .objection-card h3{
+    .dark-card h3{
       font-size:20px;
       margin-bottom:10px;
-      color:#ffe6f0;
+      color:#ffd0bd;
     }
 
-    .objection-card p{
+    .dark-card p{
       color:rgba(255,255,255,.70);
       font-size:14.5px;
       line-height:1.6;
     }
 
-    .cta{
-      background:
-        radial-gradient(circle at 50% 0%, rgba(233,121,159,.24), transparent 35%),
-        linear-gradient(180deg,#fff3f8 0%, #fffaf4 100%);
-    }
-
-    .cta-box{
+    .price-box{
       max-width:920px;
       margin:0 auto;
       background:white;
       border-radius:38px;
       padding:50px 38px;
       box-shadow:var(--shadow);
-      border:1px solid var(--line);
+      border:1px solid rgba(7,8,9,.08);
       text-align:center;
     }
 
-    .cta-box .title{margin-top:20px}
-    .cta-box .subtitle{margin:22px auto 0}
+    .price{
+      font-family:var(--serif);
+      font-size:72px;
+      line-height:1;
+      color:var(--dark);
+      font-weight:800;
+      margin-top:22px;
+    }
+
+    .price small{
+      font-family:var(--sans);
+      display:block;
+      font-size:18px;
+      color:var(--muted);
+      font-weight:700;
+      margin-top:10px;
+    }
+
+    .price-note{
+      margin-top:14px;
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    .price-box .btn{margin-top:34px}
+
+    .cta{
+      background:
+        radial-gradient(circle at 50% 0%, rgba(255,107,44,.26), transparent 35%),
+        linear-gradient(180deg,#111 0%, #070809 100%);
+      color:white;
+    }
+
+    .cta-box{
+      max-width:920px;
+      margin:0 auto;
+      background:rgba(255,255,255,.08);
+      border-radius:38px;
+      padding:54px 38px;
+      box-shadow:0 28px 80px rgba(0,0,0,.28);
+      border:1px solid rgba(255,255,255,.12);
+      text-align:center;
+      color:white;
+      backdrop-filter:blur(10px);
+    }
+
+    .cta-box .title{
+      color:white;
+      margin-top:20px;
+    }
+
+    .cta-box .title span{color:var(--orange)}
+    .cta-box .subtitle{
+      color:rgba(255,255,255,.76);
+      margin:22px auto 0;
+    }
+
     .cta-box .btn{margin-top:34px}
 
     .cta-note{
       margin-top:16px;
-      color:var(--muted);
+      color:rgba(255,255,255,.62);
       font-size:13px;
     }
 
@@ -546,7 +602,7 @@
 
     details{
       background:white;
-      border:1px solid var(--line);
+      border:1px solid rgba(7,8,9,.08);
       border-radius:22px;
       margin-bottom:14px;
       overflow:hidden;
@@ -557,7 +613,7 @@
       cursor:pointer;
       padding:22px 24px;
       font-weight:900;
-      color:var(--purple-dark);
+      color:var(--dark);
       display:flex;
       justify-content:space-between;
       gap:20px;
@@ -567,7 +623,7 @@
 
     summary::after{
       content:"+";
-      color:var(--pink);
+      color:var(--orange);
       font-size:24px;
       line-height:1;
     }
@@ -582,7 +638,7 @@
     }
 
     footer{
-      background:#2d1d36;
+      background:#050505;
       color:rgba(255,255,255,.64);
       padding:50px 0 34px;
       font-size:13px;
@@ -653,8 +709,9 @@
 
       .hero-actions{justify-content:center}
       .hero-proof{margin-left:auto;margin-right:auto}
-      .portrait-wrap{order:-1}
-      .portrait-card{max-width:330px}
+
+      .product-wrap{order:-1}
+      .product-card{max-width:360px}
 
       .floating-card{
         position:relative;
@@ -694,9 +751,9 @@
         padding-bottom:58px;
       }
 
-      .portrait-card{
-        max-width:280px;
-        border-width:7px;
+      .product-card{
+        max-width:300px;
+        padding:10px;
       }
 
       .hero h1{
@@ -721,10 +778,13 @@
       .hero-proof,
       .cards,
       .steps,
-      .objection-grid{
+      .dark-grid{
         grid-template-columns:1fr;
       }
 
+      .price{font-size:54px}
+
+      .price-box,
       .cta-box{
         padding:38px 22px;
         border-radius:30px;
@@ -746,71 +806,72 @@
   <header>
     <div class="container">
       <div class="nav">
-        <a href="#inicio" class="brand">Lô-ruana Alves<span> Nutri</span></a>
+        <a href="#inicio" class="brand">Cardápio<span> Queima Total</span></a>
 
         <nav class="nav-links">
           <a href="#para-quem">Para quem é</a>
-          <a href="#metodo">Método</a>
+          <a href="#produto">O protocolo</a>
           <a href="#sobre">Sobre</a>
           <a href="#duvidas">Dúvidas</a>
         </nav>
 
-        <a href="https://api.whatsapp.com/send?phone=5588988801400&text=Quero%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20acompanhamento%20com%20L%C3%B4-ruana%20Alves!" class="nav-cta">Começar agora</a>
+        <a href="https://pay.kiwify.com.br/1nckHn2" class="nav-cta">Comprar agora</a>
       </div>
     </div>
   </header>
 
   <main>
 
+    <!-- HERO -->
     <section class="hero" id="inicio">
       <div class="blob" style="top:-120px;right:-120px;"></div>
-      <div class="blob pink" style="bottom:-150px;left:-160px;"></div>
+      <div class="blob dark" style="bottom:-150px;left:-160px;"></div>
 
       <div class="container">
         <div class="hero-grid">
 
           <div>
-            <span class="tag">Emagrecimento sem restrições</span>
+            <span class="tag">Protocolo alimentar de 04 semanas</span>
 
             <h1>
-              Emagreça sem restrições e melhore sua relação com a <span>comida</span>.
+              Comece a evoluir agora com o <span>Cardápio Queima Total</span>.
             </h1>
 
             <p>
-              Acompanhamento nutricional para quem quer emagrecer com leveza, cuidar do intestino, sair do ciclo das dietas e construir uma rotina alimentar possível de manter.
+              Um protocolo prático de 04 semanas para mulheres comuns que querem sair do zero, organizar a alimentação e começar a construir um físico com mais método.
             </p>
 
             <div class="hero-actions">
-              <a href="https://api.whatsapp.com/send?phone=5588988801400&text=Quero%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20acompanhamento%20com%20L%C3%B4-ruana%20Alves!" class="btn">Quero mais informações</a>
-              <a href="#metodo" class="btn btn-secondary">Ver como funciona</a>
+              <a href="https://pay.kiwify.com.br/1nckHn2" class="btn">Quero meu cardápio agora</a>
+              <a href="#produto" class="btn btn-secondary">Ver o protocolo</a>
             </div>
 
             <div class="hero-proof">
               <div class="proof">
-                <strong>Sem restrições</strong>
-                <span>emagrecimento com leveza e equilíbrio</span>
+                <strong>04 semanas</strong>
+                <span>direcionamento para começar agora</span>
               </div>
 
               <div class="proof">
-                <strong>Comportamento alimentar</strong>
-                <span>mais consciência e menos culpa ao comer</span>
+                <strong>Protocolo prático</strong>
+                <span>cardápio simples para aplicar na rotina</span>
               </div>
 
               <div class="proof">
-                <strong>Intestino e saúde</strong>
-                <span>olhar para o corpo de forma integral</span>
+                <strong>Sem milagres</strong>
+                <span>método, constância e execução</span>
               </div>
             </div>
           </div>
 
-          <div class="portrait-wrap">
-            <div class="portrait-card">
-              <img src="expert.jpg" alt="Nutricionista Lô-ruana Alves">
+          <div class="product-wrap">
+            <div class="product-card">
+              <img src="produto.jpg" alt="Cardápio Queima Total 04 Semanas">
             </div>
 
             <div class="floating-card">
-              <strong>Sua mudança começa aqui</strong>
-              <span>Nutrição com acolhimento, método e estratégia para a vida real.</span>
+              <strong>O protocolo perfeito para começar</strong>
+              <span>Organize sua alimentação e dê o primeiro passo para evoluir com direção.</span>
             </div>
           </div>
 
@@ -818,153 +879,150 @@
       </div>
     </section>
 
+    <!-- PROBLEMA -->
     <section id="para-quem">
       <div class="container">
         <div class="center">
           <span class="tag">Para quem é</span>
-          <h2 class="title">Para quem cansou de tentar emagrecer vivendo entre culpa e <span>restrição</span>.</h2>
+          <h2 class="title">Para quem quer parar de improvisar e começar com <span>método</span>.</h2>
           <p class="subtitle">
-            Se você começa dietas, corta tudo, se frustra e depois sente que voltou ao ponto inicial, talvez esteja faltando uma estratégia que respeite seu comportamento e sua rotina.
+            Muitas pessoas querem mudar o físico, mas travam porque não sabem o que comer, como organizar a rotina e por onde começar.
           </p>
         </div>
 
         <div class="cards">
           <div class="card pain-card">
             <div class="icon">🔥</div>
-            <h3>Você quer emagrecer sem sofrer</h3>
+            <h3>Você quer começar agora</h3>
             <p>
-              Para quem deseja resultado, mas não quer viver presa a cardápios impossíveis, culpa ou restrições extremas.
+              Para quem precisa de um direcionamento simples para sair do zero e iniciar uma rotina alimentar com mais clareza.
             </p>
           </div>
 
           <div class="card pain-card">
-            <div class="icon">🌸</div>
-            <h3>Você tem dificuldade com constância</h3>
+            <div class="icon">🍽️</div>
+            <h3>Você não sabe o que comer</h3>
             <p>
-              Para quem até começa bem, mas depois se perde por falta de direção, suporte e estratégia realista.
+              Para quem fica perdido entre vídeos, dicas soltas e dietas aleatórias que não viram rotina.
             </p>
           </div>
 
           <div class="card pain-card">
-            <div class="icon">🌎</div>
-            <h3>Você busca atendimento online</h3>
+            <div class="icon">🎯</div>
+            <h3>Você quer evolução real</h3>
             <p>
-              Para quem quer cuidado nutricional de qualquer lugar, com acompanhamento adaptado à própria rotina.
+              Para quem entende que resultado não vem de milagre, mas de método, execução e constância.
             </p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="objection">
+    <!-- PRODUTO -->
+    <section class="dark-section" id="produto">
       <div class="container">
         <div class="split">
           <div class="copy">
-            <span class="tag">Quebra de objeções</span>
+            <span class="tag">O protocolo</span>
 
             <h2 class="title">
-              O problema não é você. O problema pode ser o método que nunca considerou sua <span>vida real</span>.
+              Cardápio Queima Total <span>04 semanas</span>.
             </h2>
 
             <p class="subtitle">
-              Emagrecer sem restrições não significa falta de estratégia. Significa construir um caminho possível, consciente e sustentável.
+              Um protocolo alimentar criado para ajudar você a dar o primeiro passo com mais organização, praticidade e direção.
             </p>
 
-            <div class="objection-grid">
-              <div class="objection-card">
-                <h3>“Eu não consigo manter dieta.”</h3>
-                <p>Talvez você só tenha tentado planos rígidos demais para a sua rotina e seu comportamento.</p>
+            <div class="dark-grid">
+              <div class="dark-card">
+                <h3>Cardápio de 04 semanas</h3>
+                <p>Uma estrutura pronta para você seguir e começar sua evolução sem ficar perdido.</p>
               </div>
 
-              <div class="objection-card">
-                <h3>“Eu sinto culpa ao comer.”</h3>
-                <p>O acompanhamento também trabalha consciência alimentar, autonomia e uma relação mais leve com a comida.</p>
+              <div class="dark-card">
+                <h3>Mais praticidade</h3>
+                <p>Direcionamento alimentar para facilitar sua rotina e reduzir improvisos.</p>
               </div>
 
-              <div class="objection-card">
-                <h3>“Tenho medo de restringir tudo.”</h3>
-                <p>A proposta é emagrecimento sem restrições extremas, com escolhas possíveis e direcionadas.</p>
+              <div class="dark-card">
+                <h3>Foco em queima</h3>
+                <p>Estratégia para quem deseja iniciar um processo de mudança corporal.</p>
               </div>
 
-              <div class="objection-card">
-                <h3>“Meu intestino vive desregulado.”</h3>
-                <p>O cuidado nutricional também pode olhar para sinais do corpo, digestão, rotina e alimentação.</p>
+              <div class="dark-card">
+                <h3>Método direto</h3>
+                <p>Sem promessa milagrosa. O foco é aplicar, manter constância e evoluir.</p>
               </div>
             </div>
           </div>
 
           <div class="image-box">
-            <img src="expert.jpg" alt="Lô-ruana Alves Nutricionista">
+            <img src="produto.jpg" alt="Produto Cardápio Queima Total">
           </div>
         </div>
       </div>
     </section>
 
+    <!-- COMO FUNCIONA -->
     <section class="section-soft" id="metodo">
       <div class="container">
         <div class="center">
           <span class="tag">Como funciona</span>
-
-          <h2 class="title">
-            Um acompanhamento para emagrecer com leveza, consciência e estratégia.
-          </h2>
-
+          <h2 class="title">Um caminho simples para começar sua transformação.</h2>
           <p class="subtitle">
-            O plano é construído considerando sua rotina, comportamento alimentar, sintomas, preferências e objetivos.
+            O objetivo é facilitar sua tomada de decisão: você acessa o protocolo, segue o cardápio e começa a ajustar sua rotina alimentar.
           </p>
         </div>
 
         <div class="steps">
           <div class="card step">
             <strong>01</strong>
-            <h3>Avaliação</h3>
-            <p>Entendimento da sua rotina, histórico, intestino, relação com a comida e objetivo.</p>
+            <h3>Você compra</h3>
+            <p>Acesse a página de pagamento e garanta seu Cardápio Queima Total.</p>
           </div>
 
           <div class="card step">
             <strong>02</strong>
-            <h3>Estratégia</h3>
-            <p>Plano alimentar personalizado, sem restrições extremas e possível de aplicar.</p>
+            <h3>Recebe acesso</h3>
+            <p>Após a confirmação, você recebe as instruções para acessar o material.</p>
           </div>
 
           <div class="card step">
             <strong>03</strong>
-            <h3>Consciência</h3>
-            <p>Orientações para melhorar escolhas, reduzir culpa e construir autonomia alimentar.</p>
+            <h3>Segue o protocolo</h3>
+            <p>Aplique o cardápio de 04 semanas com organização e constância.</p>
           </div>
 
           <div class="card step">
             <strong>04</strong>
-            <h3>Ajustes</h3>
-            <p>Acompanhamento para manter constância, corrigir rota e evoluir com leveza.</p>
+            <h3>Começa a evoluir</h3>
+            <p>Com menos improviso e mais direção, fica mais fácil sustentar o processo.</p>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- SOBRE -->
     <section id="sobre">
       <div class="container">
         <div class="split">
 
           <div class="image-box">
-            <img src="expert.jpg" alt="Lô-ruana Alves Nutri">
+            <img src="expert.jpg" alt="Herick Ebony Nutricionista e Treinador">
           </div>
 
           <div class="copy">
-            <span class="tag">A nutricionista</span>
-
-            <h2 class="title">Lô-ruana Alves</h2>
-
+            <span class="tag">O especialista</span>
+            <h2 class="title">Herick Ebony</h2>
             <p class="subtitle">
-              Nutricionista especialista em comportamento alimentar, com foco em emagrecimento sem restrições, saúde intestinal e atendimento online para quem quer mudar com leveza e estratégia.
+              Nutricionista e treinador. Ajuda mulheres comuns a construírem físicos do zero com método, estratégia e execução — sem prometer milagres.
             </p>
 
             <div class="bullets">
-              <div class="bullet"><b>✓</b> Emagrecimento sem restrições.</div>
-              <div class="bullet"><b>✓</b> Especialista em comportamento alimentar.</div>
-              <div class="bullet"><b>✓</b> Atendimento online.</div>
-              <div class="bullet"><b>✓</b> Cuidado com intestino e saúde integral.</div>
-              <div class="bullet"><b>✓</b> CRN-11/20480.</div>
+              <div class="bullet"><b>✓</b> Nutricionista e treinador.</div>
+              <div class="bullet"><b>✓</b> Foco em transformação corporal feminina.</div>
+              <div class="bullet"><b>✓</b> Método para mulheres comuns saírem do zero.</div>
+              <div class="bullet"><b>✓</b> Estratégia direta, sem promessa milagrosa.</div>
             </div>
           </div>
 
@@ -972,60 +1030,90 @@
       </div>
     </section>
 
-    <section class="cta" id="consulta">
+    <!-- PREÇO -->
+    <section class="section-soft" id="preco">
+      <div class="container">
+        <div class="price-box">
+          <span class="tag">Oferta especial</span>
+
+          <h2 class="title" style="margin-top:20px;">
+            Comece hoje o Cardápio Queima Total
+          </h2>
+
+          <p class="subtitle" style="margin:20px auto 0;">
+            Protocolo alimentar de 04 semanas para você iniciar sua evolução com mais direção e praticidade.
+          </p>
+
+          <div class="price">
+            12x R$7,02
+            <small>ou R$67,90 à vista</small>
+          </div>
+
+          <p class="price-note">
+            Acesso liberado após confirmação do pagamento.
+          </p>
+
+          <a href="https://pay.kiwify.com.br/1nckHn2" class="btn">Comprar agora</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="duvidas">
+      <div class="container">
+        <div class="center">
+          <span class="tag">Dúvidas frequentes</span>
+          <h2 class="title">Antes de comprar</h2>
+        </div>
+
+        <div class="faq">
+          <details>
+            <summary>O que é o Cardápio Queima Total?</summary>
+            <p>É um protocolo alimentar de 04 semanas criado para quem quer começar a evoluir com mais organização e direção.</p>
+          </details>
+
+          <details>
+            <summary>É um acompanhamento individual?</summary>
+            <p>Não. É um infoproduto com acesso ao protocolo/cardápio. Para acompanhamento individual, procure o atendimento profissional do especialista.</p>
+          </details>
+
+          <details>
+            <summary>Quanto custa?</summary>
+            <p>O valor informado é 12x de R$7,02 ou R$67,90 à vista.</p>
+          </details>
+
+          <details>
+            <summary>Recebo acesso imediato?</summary>
+            <p>Após a confirmação do pagamento, você recebe as instruções de acesso pela plataforma.</p>
+          </details>
+
+          <details>
+            <summary>É para quem está começando?</summary>
+            <p>Sim. A proposta do protocolo é ajudar quem quer começar agora com um caminho mais simples, organizado e prático.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="cta">
       <div class="container">
         <div class="cta-box">
           <span class="tag">Comece agora</span>
 
           <h2 class="title">
-            Sua mudança pode começar com mais leveza.
+            Pare de esperar o momento perfeito para <span>evoluir</span>.
           </h2>
 
           <p class="subtitle">
-            Clique no botão abaixo e fale pelo WhatsApp para receber mais informações sobre o acompanhamento com Lô-ruana Alves.
+            Garanta seu Cardápio Queima Total e comece suas próximas 04 semanas com mais clareza, método e direção.
           </p>
 
-          <a href="https://api.whatsapp.com/send?phone=5588988801400&text=Quero%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20acompanhamento%20com%20L%C3%B4-ruana%20Alves!" class="btn">Falar no WhatsApp</a>
+          <a href="https://pay.kiwify.com.br/1nckHn2" class="btn">Quero meu protocolo agora</a>
 
           <div class="cta-note">
-            Emagrecimento sem restrições • Comportamento alimentar • Intestino • Online
+            Cardápio Queima Total • 04 semanas • Infoproduto • Herick Ebony
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="duvidas">
-      <div class="container">
-        <div class="center">
-          <span class="tag">Dúvidas frequentes</span>
-          <h2 class="title">Antes de começar</h2>
-        </div>
-
-        <div class="faq">
-          <details>
-            <summary>O atendimento é online?</summary>
-            <p>Sim. A nutricionista atende online, permitindo acompanhamento de qualquer lugar.</p>
-          </details>
-
-          <details>
-            <summary>Preciso fazer dieta restritiva?</summary>
-            <p>Não. A proposta é emagrecimento sem restrições extremas, com estratégia e consciência alimentar.</p>
-          </details>
-
-          <details>
-            <summary>O acompanhamento trabalha comportamento alimentar?</summary>
-            <p>Sim. Lô-ruana é especialista em comportamento alimentar e trabalha a relação com a comida durante o processo.</p>
-          </details>
-
-          <details>
-            <summary>Também ajuda com intestino?</summary>
-            <p>Sim. O acompanhamento pode considerar sinais intestinais, rotina alimentar e saúde digestiva.</p>
-          </details>
-
-          <details>
-            <summary>Como faço para começar?</summary>
-            <p>Clique no botão de WhatsApp e envie a mensagem para receber mais informações sobre o acompanhamento.</p>
-          </details>
         </div>
       </div>
     </section>
@@ -1036,20 +1124,20 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <div class="footer-brand">Lô-ruana Alves Nutri</div>
-          <p>Emagrecimento sem restrições, comportamento alimentar e atendimento online.</p>
+          <div class="footer-brand">Cardápio Queima Total</div>
+          <p>O protocolo perfeito para você começar a evoluir agora mesmo.</p>
         </div>
 
         <div class="footer-links">
           <a href="#inicio">Início</a>
           <a href="#para-quem">Para quem é</a>
-          <a href="#metodo">Método</a>
-          <a href="#consulta">Começar</a>
+          <a href="#produto">O protocolo</a>
+          <a href="#preco">Comprar</a>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p>© 2026 Lô-ruana Alves Nutri. Todos os direitos reservados.</p>
+        <p>© 2026 Cardápio Queima Total. Todos os direitos reservados.</p>
         <p class="credit">Feito por DORYAN</p>
       </div>
     </div>
